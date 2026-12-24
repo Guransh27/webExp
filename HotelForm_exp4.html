@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FORMS</title>
+</head>
+<style>
+    body {
+        
+        display: flex;
+        flex-direction: column;
+        left: 550px;
+        align-items: center;
+        margin:0px;
+        border: 1px solid black;
+        padding:110px;
+        width: 300px auto;
+        text-align: center;
+        }
+    .container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 0px;
+        padding: 0px;
+        border: 1px solid black;
+        width: 300px auto;
+        text-align: center;
+    }    
+    h1{
+        display:flex;
+        justify-content: center;
+        text-align: center;
+    }    
+    form{
+        display:flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+</style>
+<body>
+    <div class="container">
+    <h1>HOTEL ROOM BOOKING</h1>
+    <form>
+        <label>Full Name</label>
+        <input type="text" name="Fullname" placeholder="Enter Your Name">
+        <br><br>
+        <label>Email</label>
+        <input type="email" name="Email" placeholder="Enter Your Email">
+        <br><br>
+        <label>Phone</label>
+        <input type="number" name="Phone number" placeholder="Enter Your Phone Number">
+        <br><br>
+        <label>Check in Date</label>
+        <input type="datetime-local" name="CheckIn">
+        <br><br>
+        <label>Check out Date</label>
+        <input type="datetime-local" name="CheckOut">
+        <br><br>
+        <label>Room Type</label>
+        <select>
+            <option> Single Room </option>
+            <option> Double Room </option>
+        </select>
+        <br><br>
+        <label>Number of Guests</label>
+        <input type="number" name="Guests">
+        <br><br>
+        <label  text-align: center;>Special Requests</label> 
+        <br>
+        <textarea type="text" name="Enter any Special requests" style="width: 250px;"></textarea>    
+        
+    </form>
+    </div>
+</body>
+</html>

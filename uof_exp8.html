@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meeting</title>
+    <style>
+        body{
+            font-family: 'Times New Roman', Times, serif;
+            margin: 2vw 19vh;
+            background: #fff;
+        }
+        h2{
+            font-size: 30px;
+            text-align: center;
+        }
+        .container{
+            display: flex;
+            margin: 0vh;
+            padding: 8vw 10vh;
+            border:2px solid black;
+            flex-direction:row;
+            gap:40px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            box-sizing: border-box;
+            min-height: 260px;
+        }
+        /* Student Card */
+        .card{
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0,0,0.12);
+            width: 280px;
+            height:205px;
+            text-align: center;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        /* Student Avatar */
+        .avatar{
+            width: 80px;
+            height: 80px;
+            background: #087cf0;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 0 auto 10px; 
+        }
+        /* Student name */
+        .name{
+            font-weight: bold;
+            font-size: 17px;
+            margin:8px 0;  
+        }
+        /* Student Details */
+        .detail{
+            font-size: 16px;
+            color: #555;
+            margin:5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h2>Student Profile Cards</h2>
+    <div class="container">
+        <div class="card">
+            <div class="avatar">JK</div>
+            <div class="name">Jeet Kumar</div>
+            <div class="detail">Btech-CSE</div>
+            <div class="detail">Admission Number-2026B15310235</div>
+            <div class="detail">1st Year</div>
+        </div>    
+        <div class="card">
+            <div class="avatar">GG</div>
+            <div class="name">Guransh Gupta</div>
+            <div class="detail">Btech-AIML</div>
+            <div class="detail">Admission Number-2026B15310090</div>
+            <div class="detail">1st Year</div>
+        </div>
+        <div class="card">
+            <div class="avatar">RK</div>
+            <div class="name">Rohit Kumar</div>
+            <div class="detail">Btech-ECE</div>
+            <div class="detail">Admission Number-2026B15412093</div>
+            <div class="detail">1st Year</div>
+        </div>
+        <div class="card">
+            <div class="avatar">AS</div>
+            <div class="name">Abhishek Sahu</div>
+            <div class="detail">Btech-DS</div>
+            <div class="detail">Admission Number-2026B1541412</div>
+            <div class="detail">1st Year</div>
+        </div>  
+    </div>
+
+</body>
+</html>

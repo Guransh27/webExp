@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        
+        h1{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container{
+            margin:2vh 4vw;
+            padding:5vh 5vw;
+            border:0.1vh solid black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 20px;
+            font-weight: 400;
+            text-align: center;
+            color:#555;
+        }
+        button{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <div class="container">
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="Fullname" placeholder="Enter Your Name">
+        <br>
+        <br>
+        <br>
+        <label>Email:</label>
+        <input type="email" name="Email" placeholder="Enter Your Email address">
+        <br>
+        <br>
+        <br>
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter Password">
+        <br>
+        <br>
+        <br>
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="Others" name="gender" value="female">
+        <label for="Others">Others</label>
+        <br>
+        <br>
+        <br>
+        <label style="text-align:center;">Course:</label>
+        <select>
+            <option>Select Course</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>ElCE</option>
+            <option>DS</option>
+            <option>ME</option>
+            <option>AIML</option>
+        </select>
+        <br>
+        <br>
+        <br>
+        <label>Contact No:</label>
+        <input type="number" name="number" placeholder="Enter Your Number">
+        <br>
+        <br>
+        <br>
+        <label style="text-align: center;">Address:</label>
+        <br>
+        <textarea type="text" name="Enter any Special requests" style="width: 350px;height: 100px;"placeholder="Enter Your Address"></textarea>
+        </textarea>
+        <br>
+        <br>
+        <br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>      
+    </form>
+    </div>
+    <p style="text-align: center;"> &copy; 2026 Student Registration Portal</p>
+</body>
+</html>
